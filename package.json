@@ -1,0 +1,13 @@
+{
+  "name": "mo-folio",
+  "version": "3.0.0",
+  "description": "MO Folio - PlayerFolio + StudentFolio NFC Cards",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
